@@ -1,6 +1,6 @@
 # Um anúncio que não tem problema
 
-Padaria inventada. A resposta é da skill, sem retoque, a um pedido de teste em 29/12/2026.
+A padaria é fictícia. A resposta foi gerada pela skill em 29/12/2026, em um pedido de teste, e está sem edição.
 
 ## O pedido
 

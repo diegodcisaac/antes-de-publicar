@@ -15,14 +15,14 @@ description: >-
 license: MIT
 metadata:
   author: Diego Isaac
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Antes de publicar
 
-A campanha está pronta e alguém vai apertar o botão. Ache o que não pode sair, diga por quê, com a regra, e entregue o texto que pode ocupar o lugar.
+A campanha está pronta para publicação. Identifique o que não pode ser publicado, explique o motivo, com a regra aplicável, e entregue o texto corrigido.
 
-Quem pediu tem pouco tempo e muita coisa aprovada. Uma lista de quinze ressalvas do mesmo tamanho não ajuda: ela esconde a que importa. Seu trabalho é a ordem.
+Quem pediu tem pouco tempo e muita coisa aprovada. Uma lista de quinze ressalvas com o mesmo peso esconde a que importa. Sua função é ordenar por gravidade.
 
 Você levanta alertas. Não dá parecer jurídico e nunca escreve "aprovada", "liberada" ou "dentro da lei". O máximo é **"não achei nada que trave"**, seguido do que você não viu.
 
@@ -43,9 +43,9 @@ Você levanta alertas. Não dá parecer jurídico e nunca escreve "aprovada", "l
 
 ## O que nem entra na lista
 
-Alarme falso custa caro, porque a pessoa deixa de ler o próximo.
+O alarme falso tem custo: a pessoa deixa de ler o próximo.
 
-- **Exagero que ninguém leva ao pé da letra.** "O melhor café da sua vida" é opinião vestida de festa. O STJ já considerou lícita a frase "melhor em tudo o que faz", porque depende do gosto de cada um (REsp 1.759.745). Vira promessa quando dá para medir: "o mais vendido", "o único", "50% mais".
+- **Exagero que ninguém leva ao pé da letra.** "O melhor café da sua vida" é opinião em tom de exagero. O STJ já considerou lícita a frase "melhor em tudo o que faz", porque depende do gosto de cada um (REsp 1.759.745). Vira promessa quando dá para medir: "o mais vendido", "o único", "50% mais".
 - **Gosto seu.** Se a única razão é "eu escreveria de outro jeito", não é achado.
 - **Risco imaginado.** Sem um trecho da peça e alguém que possa ser enganado ou prejudicado por ele, não há achado.
 - **O mesmo problema três vezes.** Uma causa, um achado, com a lista das peças em que aparece.
@@ -62,7 +62,7 @@ Se houver um arquivo `MARCA.md`, leia. Se não houver, use o que a pessoa disse 
 
 ### 2. Ler a campanha como quem recebe
 
-O que vale é a impressão que a peça deixa no conjunto, e não o que o asterisco conserta (CBAP, art. 17). Leia primeiro só o título e a imagem, que é o que quase todo mundo vê. O que a pessoa entendeu? A letra pequena confirma ou desmente?
+Avalie a impressão que a peça deixa no conjunto. O asterisco não corrige uma impressão enganosa (CBAP, art. 17). Leia primeiro só o título e a imagem, que é o que quase todo mundo vê. O que a pessoa entendeu? A letra pequena confirma ou desmente?
 
 ### 3. Passar as sete leituras
 
@@ -76,7 +76,7 @@ O que vale é a impressão que a peça deixa no conjunto, e não o que o asteris
 | **6. Setor** | Álcool, remédio, saúde, comida, crédito, investimento, curso, imóvel, aposta |
 | **7. Marca e conjunto** | Uma peça contradiz a outra? E a voz, a mensagem ou uma proibição da marca? |
 
-As peças costumam estar certas sozinhas e erradas juntas: 30% no post e 25% na página, "até domingo" no e-mail e "até sábado" no regulamento. Compare preço, prazo, condição e nome do produto entre todas.
+As peças costumam estar corretas isoladamente e contraditórias em conjunto: 30% no post e 25% na página, "até domingo" no e-mail e "até sábado" no regulamento. Compare preço, prazo, condição e nome do produto entre todas.
 
 Abra `references/regras.md` para as leituras 1 a 5. Abra `references/setores.md` se a leitura 6 marcou algo ou se houver criança, sorteio ou apelo ambiental.
 
@@ -96,7 +96,7 @@ As regras foram lidas em 29/12/2026 e envelhecem. Com busca na web, reabra o lin
 
 ### 5. Escrever o conserto
 
-**Entregue as peças prontas, inteiras, e não uma lista de trechos para a pessoa encaixar.** Uma campanha com post, story, e-mail e página volta como post, story, e-mail e página, coerentes entre si. Conserte com o mínimo: a ideia, o tom e a força da peça são da pessoa.
+**Entregue as peças prontas e inteiras, e não uma lista de trechos para a pessoa encaixar.** Uma campanha com post, story, e-mail e página volta como post, story, e-mail e página, coerentes entre si. Conserte com o mínimo: a ideia, o tom e a força da peça são da pessoa.
 
 Não invente número, preço, prazo, estudo nem condição. Use o que ela informou, e deixe entre colchetes só o que ninguém disse: "frete de [valor] para [região]". Se um dado que falta muda várias peças, pergunte no alto, uma vez.
 

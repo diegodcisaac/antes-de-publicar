@@ -1,10 +1,10 @@
 # As regras, por leitura
 
-Lidas em 29/12/2026, no texto original. Isto é um resumo para achar a regra certa, e não o texto da lei. Antes de sustentar uma trava, abra o link.
+Lidas em 29/12/2026, no texto original. Este resumo ajuda a localizar a regra aplicável e não substitui o texto da lei. Antes de sustentar uma trava, abra o link.
 
 **CDC** é o Código de Defesa do Consumidor, [Lei 8.078/1990](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm). É lei. **CBAP** é o Código Brasileiro de Autorregulamentação Publicitária, do [CONAR](https://www.conar.org.br/codigos). É regra do setor: o CONAR adverte, recomenda corrigir ou suspender, e divulga quem não acata (CBAP, art. 50).
 
-Onde está escrito "leitura nossa", a frase é interpretação, e não o que a norma diz.
+Onde está escrito "leitura nossa", a frase é interpretação nossa e não consta da norma.
 
 ## 1. Promessa
 

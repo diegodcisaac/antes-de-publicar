@@ -5,15 +5,15 @@
     "url": "https://github.com/diegodcisaac"
   },
   "metadata": {
-    "description": "Revise a campanha antes de ela sair: o que trava, o que espera prova e o texto que entra no lugar, com alertas do CONAR e do Código de Defesa do Consumidor.",
-    "version": "0.1.0"
+    "description": "Submeta a campanha a uma revisão antes de publicar: o que impede a publicação, o que depende de comprovação e o texto corrigido, com alertas do CONAR e do Código de Defesa do Consumidor.",
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "antes-de-publicar",
       "source": "./",
-      "description": "Revise a campanha antes de ela sair: o que trava, o que espera prova e o texto que entra no lugar, com alertas do CONAR e do Código de Defesa do Consumidor.",
-      "version": "0.1.0",
+      "description": "Submeta a campanha a uma revisão antes de publicar: o que impede a publicação, o que depende de comprovação e o texto corrigido, com alertas do CONAR e do Código de Defesa do Consumidor.",
+      "version": "0.1.1",
       "author": {
         "name": "Diego Isaac"
       },

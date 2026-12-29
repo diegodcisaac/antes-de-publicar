@@ -1,6 +1,6 @@
 # Uma campanha com quatro peças e um MARCA.md
 
-Marca, influenciadora e números são inventados. A resposta é da skill, sem retoque, a um pedido de teste em 29/12/2026.
+Marca, influenciadora e números são fictícios. A resposta foi gerada pela skill em 29/12/2026, em um pedido de teste, e está sem edição.
 
 ## O pedido
 
