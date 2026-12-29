@@ -1,0 +1,36 @@
+{
+  "name": "antes-de-publicar",
+  "owner": {
+    "name": "Diego Isaac",
+    "url": "https://github.com/diegodcisaac"
+  },
+  "metadata": {
+    "description": "Revise a campanha antes de ela sair: o que trava, o que espera prova e o texto que entra no lugar, com alertas do CONAR e do Código de Defesa do Consumidor.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "antes-de-publicar",
+      "source": "./",
+      "description": "Revise a campanha antes de ela sair: o que trava, o que espera prova e o texto que entra no lugar, com alertas do CONAR e do Código de Defesa do Consumidor.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Diego Isaac"
+      },
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "marketing",
+        "publicidade",
+        "conar",
+        "codigo-de-defesa-do-consumidor",
+        "revisao",
+        "campanha",
+        "compliance",
+        "influenciadores",
+        "ad-review",
+        "brazil"
+      ]
+    }
+  ]
+}
