@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-pt-dark.jpg">
-  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Antes de publicar e a frase: A IA lê a campanha inteira, diz o que trava e entrega o texto que entra no lugar. À direita, a ursa Chocolat sentada, em fundo amarelo">
+  <img src="assets/banner-pt.jpg" alt="Banner. À esquerda, o nome Antes de publicar e a frase: A IA revisa a campanha, aponta o que impede a publicação e entrega o texto corrigido. À direita, a ursa Chocolat sentada, em fundo amarelo">
 </picture>
 
 # Antes de publicar
